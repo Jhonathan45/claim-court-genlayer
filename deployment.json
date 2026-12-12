@@ -1,0 +1,24 @@
+{
+ "network": "studionet",
+ "deployer": "0x3c9746d8D2dfbCb2F9f0f2333754Aec38F4217fA",
+ "deployTx": "0x2510355f3a5f98dc3a3c6cf2a8d99d780cb624fc75419c398d345b670bc4edb1",
+ "contract": "0x4Db1d71d8b7ad6E0ab3A4496B22a803d0022CEf6",
+ "status": 5,
+ "at": "2026-12-12T12:48:36.912Z",
+ "submitTx": "0xfc100eed461e0cb75bac7242dc9daf222a5360b4e2a56941288145f8143fc6f4",
+ "resolveTx": "0x79d557b9685afcb00b6354b45bce419418d250c614eb93e76c60fdce4e7987d6",
+ "demoClaim": {
+  "author": "0x3c9746d8D2dfbCb2F9f0f2333754Aec38F4217fA",
+  "challenger": "",
+  "counter_evidence": "",
+  "evidence": "The paper is dated October 31, 2008 and lists Satoshi Nakamoto as author; it is archived at bitcoin.org/bitcoin.pdf and cited as such by Wikipedia.",
+  "rounds": 1,
+  "statement": "The Bitcoin white paper was published in 2008 under the name Satoshi Nakamoto.",
+  "status": "resolved",
+  "verdict": "supported"
+ },
+ "stats": {
+  "claims": 1,
+  "resolutions": 1
+ }
+}
