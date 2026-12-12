@@ -1,0 +1,29 @@
+{
+ "network": "studionet",
+ "deployer": "0x3c9746d8D2dfbCb2F9f0f2333754Aec38F4217fA",
+ "deployTx": "0x98c8a735c0950af911885ed86fb3a058c22d2f22e4f67a805db23b5e0df4fb91",
+ "contract": "0x06597799e713b392fdC8cde8d2C9A4a519A5C923",
+ "createTx": "0x24824238e36fb0da7ef6beca21642d4a869fdb39696e7c0df7da960724efc5d3",
+ "submitTx": "0x2b571f35b916898660f8b130d98f57f6c26f5335a8b198db4f451e06499ebd6f",
+ "disputeTx": "0x926f75bd8cf9c089e9001ba59835fec5bb6470a36fe0ff1175a0e64eccc94560",
+ "demoMilestone": {
+  "client": "0x3c9746d8D2dfbCb2F9f0f2333754Aec38F4217fA",
+  "criteria": "Deliverable must be a deployed Intelligent Contract on Studionet that: (1) registers claims with evidence, (2) allows challenges with counter-evidence, (3) resolves via validator LLM adjudication, (4) exposes a public stats view. Provide contract address and repo link as evidence.",
+  "deliverable": "Deployed ClaimCourt at 0x4Db1d71d8b7ad6E0ab3A4496B22a803d0022CEf6 on Studionet (deploy tx 0x2510355f3a5f98dc3a3c6cf2a8d99d780cb624fc75419c398d345b670bc4edb1). It registers claims with evidence, accepts challenges with counter-evidence, resolves via prompt_comparative validator adjudication (demo claim resolved: supported), and exposes stats/reputation views. Source: https://github.com/Jhonathan45/claim-court-genlayer",
+  "reward_points": 100,
+  "rounds": 1,
+  "status": "settled",
+  "title": "Fact-check registry contract",
+  "verdict": "meets",
+  "worker": "0x3c9746d8D2dfbCb2F9f0f2333754Aec38F4217fA"
+ },
+ "workerRecord": {
+  "points": 100,
+  "settled": 1
+ },
+ "stats": {
+  "milestones": 1,
+  "settled": 1
+ },
+ "at": "2026-12-12T12:53:33.566Z"
+}
